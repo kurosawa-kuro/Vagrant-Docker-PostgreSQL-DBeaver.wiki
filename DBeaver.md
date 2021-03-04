@@ -1,7 +1,7 @@
 |  ラベル  |  データ  |
 | ---- | ---- |
 |  Host  |  user  |
-|  パスワード  |  password  |
+|  Database|  password  |
 |  データベース名  |  first_tutorial  |
 |  ポート番号  |  5432  |
 
