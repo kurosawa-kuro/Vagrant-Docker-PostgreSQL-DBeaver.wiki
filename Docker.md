@@ -51,4 +51,5 @@ end
 
 ```
 vagrant up --provision
+vagrant ssh
 ```
