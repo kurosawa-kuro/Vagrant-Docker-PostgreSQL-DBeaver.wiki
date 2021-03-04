@@ -42,4 +42,4 @@ SELECT  users.name, posts.title FROM users, posts WHERE users.id = posts.user_id
 ```
 
 ## 参考
-https://qiita.com/yusk24/items/e102f3660120ff4fa5e0
+[PostgreSQL チートシート 入門](https://qiita.com/yusk24/items/e102f3660120ff4fa5e0)
