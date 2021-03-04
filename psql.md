@@ -1,3 +1,12 @@
+# Dockerディレクトリに入る
+
+```
+ls -la
+cd docker
+pwd
+ls -la
+```
+
 # Dockerコンテナに入る
 ```
 docker exec -it postgres_container /bin/bash
