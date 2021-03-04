@@ -12,6 +12,9 @@ ls -la
 docker-compose up -d
 ```
 
+この時点で自動的に下記が実行され、データベースにテーブルとレコードが挿入される
+[setup.sql](https://github.com/kurosawa-kuro/Vagrant-Docker-PostgreSQL-DBeaver/blob/main/docker/initdb/setup.sql)
+
 # Dockerコンテナに入る
 ```
 docker exec -it postgres_container /bin/bash
