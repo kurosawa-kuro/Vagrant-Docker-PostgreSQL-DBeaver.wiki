@@ -22,7 +22,9 @@ docker --version
 docker-compose -v
 ```
 
-#Vagrantを作り直す度に実行するのは時間が勿体ないので、provisionで効率化
+#provision
+
+Vagrantを作り直す度に実行するのは時間が勿体ないので、provisionで効率化  
 ついでにDocker-Compose関連もアップロード
 
 ```
