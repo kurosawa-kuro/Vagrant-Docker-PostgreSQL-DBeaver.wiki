@@ -3,7 +3,7 @@
 docker exec -it postgres_container /bin/bash
 ```
 
-# psql（ポスグレ cui クライアント）に入る
+# psql（CUI DB クライアント）に入る
 ユーザーとデータベース名を指定する必要がある
 
 ```
