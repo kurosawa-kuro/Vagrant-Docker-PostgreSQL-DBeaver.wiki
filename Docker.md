@@ -1,4 +1,4 @@
-#インストール手順
+# インストール手順
 
 ```
 sudo yum update -y
@@ -22,7 +22,7 @@ docker --version
 docker-compose -v
 ```
 
-#provision
+# provision
 
 Vagrantを作り直す度に実行するのは時間が勿体ないので、provisionで効率化  
 ついでにDocker-Compose関連もアップロード
@@ -45,7 +45,10 @@ Vagrant.configure("2") do |config|
 end
 ```
 
-起動方法は
+# Repository
+link
+
+# 起動方法
 
 ```
 vagrant up --provision
