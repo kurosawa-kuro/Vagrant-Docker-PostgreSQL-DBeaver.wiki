@@ -1,0 +1,19 @@
+Dockerコンテナに入る
+docker exec -it postgres_container /bin/bash
+
+ユーザーとデータベース名を指定してpsql（ポスグレ cui クライアント）に入る
+psql -U user first_tutorial
+
+データベース一覧を表示
+\l
+
+テーブル一覧を表示
+\dt
+
+抽出する
+SELECT  * FROM users;
+SELECT  * FROM posts;
+SELECT  users.name, posts.title FROM users, posts WHERE users.id = posts.user_id;
+
+psqlを終了する
+\q
