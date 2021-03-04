@@ -1,4 +1,4 @@
-windowsのターミナルはSSHできないので、private_networkを利用する。
+windowsのターミナルはSSHできないので、private_networkを利用する。  
 また、private_networkでホストのブラウザやIDEからアクセスできるようになる
 
 下記をコメントインする
