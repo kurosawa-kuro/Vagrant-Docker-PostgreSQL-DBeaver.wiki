@@ -1,3 +1,5 @@
+#インストール手順
+
 ```
 sudo yum update -y
 sudo yum upgrade -y
@@ -18,4 +20,31 @@ sudo usermod -aG docker $USER
 
 docker --version
 docker-compose -v
+```
+
+#Vagrantを作り直す度に実行するのは時間が勿体ないので、provisionで効率化
+ついでにDocker-Compose関連もアップロード
+
+```
+Vagrant.configure("2") do |config|
+  # Every Vagrant development environment requires a box. You can search for
+  # boxes at https://vagrantcloud.com/search.
+  config.vm.box = "centos/7"
+
+  # Create a private network, which allows host-only access to the machine
+  # using a specific IP.
+  config.vm.network "private_network", ip: "192.168.33.10"
+  
+  # 【Virtual Machine】
+  config.vm.provision :shell, privileged: false, path: "bootstrap/vm_docker.sh"
+
+  # 【Upload File】
+  config.vm.provision "file", source: "./docker", destination: "$HOME/docker"
+end
+```
+
+起動方法は
+
+```
+vagrant up --provision
 ```
