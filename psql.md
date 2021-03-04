@@ -9,6 +9,14 @@ docker exec -it postgres_container /bin/bash
 ```
 psql -U user first_tutorial
 ```
+
+|  ラベル  |  データ  |
+| ---- | ---- |
+|  ユーザー名  |  user  |
+|  パスワード  |  password  |
+|  データベース名  |  first_tutorial  |
+|  ポート番号  |  5432  |
+
 # データベース一覧を表示
 
 ```
