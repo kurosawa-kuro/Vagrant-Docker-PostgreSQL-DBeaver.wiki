@@ -16,4 +16,4 @@
 
 ## [DBeaver](https://github.com/kurosawa-kuro/Vagrant-Docker-PostgreSQL-DBeaver/wiki/DBeaver)
 
-## [VSC Remote Desktop](#)
+## [VSCODE Remote Development](#)
