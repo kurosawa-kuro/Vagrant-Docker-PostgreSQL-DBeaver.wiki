@@ -6,9 +6,9 @@
 
 * [タイムアウト対策](https://github.com/kurosawa-kuro/vagrant/wiki/private_network%E8%A8%AD%E5%AE%9A)
 
-* [private_network設定](https://github.com/kurosawa-kuro/vagrant/wiki/private_network%E8%A8%AD%E5%AE%9A)
-
 * [メモリアップ](https://github.com/kurosawa-kuro/vagrant/wiki/private_network%E8%A8%AD%E5%AE%9A)
+
+* [private_network設定](https://github.com/kurosawa-kuro/vagrant/wiki/private_network%E8%A8%AD%E5%AE%9A)
 
 ## [Docker](https://github.com/kurosawa-kuro/vagrant/wiki/Docker)
 
