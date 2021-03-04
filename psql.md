@@ -9,7 +9,7 @@ ls -la
 
 # Dockerコンテナを起動
 ```
-docker-compose up
+docker-compose up -d
 ```
 
 # Dockerコンテナに入る
