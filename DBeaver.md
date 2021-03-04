@@ -1,9 +1,9 @@
 |  ラベル  |  データ  |
 | ---- | ---- |
-|  Host  |  user  |
-|  Database|  password  |
-|  ユーザー名  |  first_tutorial  |
-|  パスワード  |  5432  |
+|  Host  | 192.168.33.10 |
+|  Database|  first_tutorial  |
+|  ユーザー名  |  user    |
+|  パスワード  |  password  |
 
 ![](https://user-images.githubusercontent.com/15902862/109946551-b3427c80-7d1b-11eb-95c7-cc99e63de31e.JPG)
 
