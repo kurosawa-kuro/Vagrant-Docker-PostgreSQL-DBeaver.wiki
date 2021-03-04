@@ -7,6 +7,11 @@ pwd
 ls -la
 ```
 
+# Dockerコンテナを起動
+```
+docker-compose up
+```
+
 # Dockerコンテナに入る
 ```
 docker exec -it postgres_container /bin/bash
