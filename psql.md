@@ -7,6 +7,7 @@ docker exec -it postgres_container /bin/bash
 ユーザーとデータベース名を指定する必要がある
 
 ```
+psql -U <ユーザー名> <データベース名>
 psql -U user first_tutorial
 ```
 
