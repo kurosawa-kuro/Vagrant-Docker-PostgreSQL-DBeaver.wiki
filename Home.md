@@ -10,7 +10,7 @@
 
 * [private_network設定](https://github.com/kurosawa-kuro/Vagrant-Docker-PostgreSQL-DBeaver/wiki/%E8%A8%AD%E5%AE%9A-private_network)
 
-## [Docker](https://github.com/kurosawa-kuro/vagrant/wiki/Docker)
+## [Docker インストール](https://github.com/kurosawa-kuro/vagrant/wiki/Docker)
 
 ## [psql](https://github.com/kurosawa-kuro/vagrant/wiki/psql)
 
