@@ -1,7 +1,7 @@
 いちいちvagrantコマンドを入力しなくてよくなる
 
 事前準備
-管理者権限で起動し下記コマンドで開放する
+管理者権限でPowerShellを起動し下記コマンドで開放する
 
 ```
 Set-ExecutionPolicy RemoteSigned
