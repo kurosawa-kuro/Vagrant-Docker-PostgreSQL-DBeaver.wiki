@@ -54,4 +54,4 @@ vagrant up --provision
 vagrant ssh
 ```
 
-[PowerShell](https://github.com/kurosawa-kuro/Vagrant-Docker-PostgreSQL-DBeaver/wiki/PowerShell%E3%81%A7Vagrant%E3%82%92%E5%88%B6%E5%BE%A1)
+[PowerShellでVagrantを制御](https://github.com/kurosawa-kuro/Vagrant-Docker-PostgreSQL-DBeaver/wiki/PowerShell%E3%81%A7Vagrant%E3%82%92%E5%88%B6%E5%BE%A1)
