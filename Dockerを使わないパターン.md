@@ -13,7 +13,7 @@ useradd -m -d /home/postgres postgres
 passwd postgres
 ```
 
-# postgresdbを操作するpostgresユーザーを作成
+# postgresユーザーに切り替える
 
 ```
 su - postgres
