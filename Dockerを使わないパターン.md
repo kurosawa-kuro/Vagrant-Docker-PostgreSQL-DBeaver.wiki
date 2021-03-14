@@ -96,10 +96,12 @@ su - postgres
 
 vi ~/.bash_profile
 
-```
+
+################################################################################
 export PATH=/usr/local/pgsql/bin:$PATH
 export LD_LIBRARY_PATH=/usr/local/pgsql/lib:$LD_LIBRARY_PATH
-```
+################################################################################
+
 
 source ~/.bash_profile
 
