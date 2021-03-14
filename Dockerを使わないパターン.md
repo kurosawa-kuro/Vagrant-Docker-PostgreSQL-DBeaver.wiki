@@ -31,6 +31,8 @@ pwd
 ls -la
 ```
 
+# postgresの圧縮ファイルをダウンロード
+
 ```
 wget https://ftp.postgresql.org/pub/source/v11.2/postgresql-11.2.tar.gz
 ls -la
@@ -43,16 +45,22 @@ ls -la
 ls -la ./configure
 ```
 
+# postgreユーザーでmakeする
+
 ```
 ./configure
 make
 ```
+
+# rootユーザーでmake installする
 
 ```
 exit
 cd /home/postgres/tmp/postgresql-11.2
 make install
 ```
+
+# 環境変数を設定する
 
 ```
 su - postgres
@@ -68,9 +76,13 @@ export LD_LIBRARY_PATH=/usr/local/pgsql/lib:$LD_LIBRARY_PATH
 source ~/.bash_profile
 ```
 
+# データベースクラスタの作成
+
 ```
 initdb -D /home/postgres/data --no-locale
 ```
+
+# データベースの起動
 
 ```
 pg_ctl start -D /home/postgres/data -w
